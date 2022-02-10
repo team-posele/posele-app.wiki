@@ -1,6 +1,6 @@
-For consistent trained models, please follow the guidelines below!
-
 # Training Pose Model with [Teachable Machine](https://teachablemachine.withgoogle.com/)
+For consistency across our trained models, please follow the guidelines below!
+
 ## Setup Model
 1. Go to the [Pose Project](https://teachablemachine.withgoogle.com/train/pose) page.
 2. Edit _Class 1_ to _target_
