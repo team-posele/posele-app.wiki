@@ -1,7 +1,7 @@
-# Model Training Guidelines with Teachable Machine
 For consistent trained models, please follow the guidelines below!
 
-## Training Pose Model with [Teachable Machine](https://teachablemachine.withgoogle.com/)
+# Training Pose Model with [Teachable Machine](https://teachablemachine.withgoogle.com/)
+## Setup Model
 1. Go to the [Pose Project](https://teachablemachine.withgoogle.com/train/pose) page.
 2. Edit _Class 1_ to _target_
 
@@ -12,7 +12,7 @@ For consistent trained models, please follow the guidelines below!
 > ![image](https://user-images.githubusercontent.com/42985918/153485987-77934ef6-a75f-452b-bbf2-901b37ec9bf7.png)
 > ![image](https://user-images.githubusercontent.com/42985918/153493849-70313c14-2a40-4f87-9e0c-ee9098dcfc0e.png)
 
-
+## Data Collection
 4. For data collection, click on _Webcam_.
 5. Click on the settings icon and set it to _FPS: 24, Hold to Record: off, Delay: 5 seconds, Duration: 10 seconds_, and click _Save Settings_.
 
@@ -24,8 +24,7 @@ For consistent trained models, please follow the guidelines below!
 > ![image](https://user-images.githubusercontent.com/42985918/153493705-1ce39b06-b897-4e0e-9107-66b02ac3e8d5.png)
 > ![image](https://user-images.githubusercontent.com/42985918/153493757-9b96d907-d863-4f1d-bd5e-fe7c9da27105.png)
 
-
-
+## Train Model
 7. Once data collection is complete, click on _Train Model_ with its default settings. Make sure to not change browser tabs in order to complete the training process.
 
 > ![image](https://user-images.githubusercontent.com/42985918/153490848-212413fe-a9ea-4019-ba45-1b458dac8b5c.png)
@@ -34,7 +33,7 @@ For consistent trained models, please follow the guidelines below!
 
 > ![image](https://user-images.githubusercontent.com/42985918/153493564-33ebeeb0-255b-4876-81ec-7beeae3ac111.png)
 
-
+## Export Model
 9. Click on _Export Model_, then _Upload my model_ to generate a URL link for your custom trained model.
 
 > ![image](https://user-images.githubusercontent.com/42985918/153491259-fe6b4c8f-6847-4f54-83af-82d8f4fc987b.png)
@@ -44,5 +43,3 @@ For consistent trained models, please follow the guidelines below!
 10. Copy the generated URL link to the Firebase database along with your reference pose image.
 
 > ![image](https://user-images.githubusercontent.com/42985918/153492863-ecca4e69-954e-4094-afc9-d73cfd7bab40.png)
-
-
