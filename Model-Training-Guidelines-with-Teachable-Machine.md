@@ -1,4 +1,4 @@
-# Training Pose Model with [Teachable Machine](https://teachablemachine.withgoogle.com/)
+# Model Training Guidelines with [Teachable Machine](https://teachablemachine.withgoogle.com/)
 For consistency across our trained models, please follow the guidelines below!
 
 ## Setup Model
