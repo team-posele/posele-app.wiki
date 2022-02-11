@@ -43,3 +43,16 @@ For consistency across our trained models, please follow the guidelines below!
 10. Copy the generated URL link to the Firebase database along with your reference pose image.
 
 > ![image](https://user-images.githubusercontent.com/42985918/153492863-ecca4e69-954e-4094-afc9-d73cfd7bab40.png)
+
+## Download Model
+11. Click on the menu tab to the top left, and click on _Download project as a file_.
+
+> <img width="358" alt="image" src="https://user-images.githubusercontent.com/42985918/153535776-bfc502e0-fc9c-44bb-bb0c-d15ba6a76f07.png">
+> <img width="360" alt="image" src="https://user-images.githubusercontent.com/42985918/153535765-d28d56c6-efb2-4dab-8de4-a9a36a9f8775.png">
+
+12. Rename the downloaded file to your model's name (e.g. **letter_p.tm**).
+
+13. You can load this model by clicking on _Open project from file_ and selecting the downloaded **.tm** file.
+
+> <img width="354" alt="image" src="https://user-images.githubusercontent.com/42985918/153535893-51f49dba-4909-4c04-afb5-1e669d4b7794.png">
+
