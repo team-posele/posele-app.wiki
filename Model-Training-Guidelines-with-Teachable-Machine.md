@@ -52,7 +52,7 @@ For consistency across our trained models, please follow the guidelines below!
 
 12. Rename the downloaded file to your model's name (e.g. **letter_p.tm**).
 
-13. You can load this model by clicking on _Open project from file_ and selecting the downloaded **.tm** file.
+13. You can load this model by clicking on _Open project from file_ and selecting the downloaded _.tm_ file.
 
 > <img width="354" alt="image" src="https://user-images.githubusercontent.com/42985918/153535893-51f49dba-4909-4c04-afb5-1e669d4b7794.png">
 
