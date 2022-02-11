@@ -50,7 +50,7 @@ For consistency across our trained models, please follow the guidelines below!
 > <img width="358" alt="image" src="https://user-images.githubusercontent.com/42985918/153535776-bfc502e0-fc9c-44bb-bb0c-d15ba6a76f07.png">
 > <img width="360" alt="image" src="https://user-images.githubusercontent.com/42985918/153535765-d28d56c6-efb2-4dab-8de4-a9a36a9f8775.png">
 
-12. Rename the downloaded file to your model's name (e.g. **letter_p.tm**).
+12. Rename the downloaded file to your model's name (e.g. _letter_p.tm_).
 
 13. You can load this model by clicking on _Open project from file_ and selecting the downloaded _.tm_ file.
 
